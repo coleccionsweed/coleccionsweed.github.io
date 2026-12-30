@@ -1772,7 +1772,7 @@
   {
     "id": "fc-barcelona-10-11-sticker-pack",
     "name": "FC Barcelona 10-11",
-    "franchise": "La Liga",
+    "franchise": "Barça",
     "brand": "Panini",
     "purchasePrice": "0,00€",
 	"year": "2010",
@@ -1780,6 +1780,19 @@
     "barcode": "8424248999032",
     "language": "Español",
     "folder": "fc-barcelona-10-11-sticker-pack",
+    "category": "card-packs"
+  },
+  {
+    "id": "el-barca-de-las-seis-copas-sticker-pack",
+    "name": "El Barça de las seis copas",
+    "franchise": "Barça",
+    "brand": "Panini",
+    "purchasePrice": "0,00€",
+	"year": "2009",
+    "condition": "Nuevo",
+    "barcode": "8424248998349",
+    "language": "Español",
+    "folder": "el-barca-de-las-seis-copas-sticker-pack",
     "category": "card-packs"
   }
 ]
