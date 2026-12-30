@@ -1755,5 +1755,18 @@
     "language": "Español",
     "folder": "fortnite-ready-to-jump-sticker-pack",
     "category": "card-packs"
+  },
+  {
+    "id": "la-liga-26-27-sticker-pack",
+    "name": "La Liga 26-27",
+    "franchise": "La Liga",
+    "brand": "Panini",
+    "purchasePrice": "0,00€",
+	"year": "2026",
+    "condition": "Nuevo",
+    "barcode": "8424248928773",
+    "language": "Español",
+    "folder": "la-liga-26-27-sticker-pack",
+    "category": "card-packs"
   }
 ]
