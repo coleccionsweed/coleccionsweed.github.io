@@ -1794,5 +1794,31 @@
     "language": "Español",
     "folder": "el-barca-de-las-seis-copas-sticker-pack",
     "category": "card-packs"
+  },
+  {
+    "id": "espana-2024-carrefour-sticker-pack",
+    "name": "España 2024 - Carrefour",
+    "franchise": "World Cup",
+    "brand": "Panini",
+    "purchasePrice": "0,00€",
+	"year": "2024",
+    "condition": "Nuevo",
+    "barcode": "8051708016611",
+    "language": "Español",
+    "folder": "espana-2024-carrefour-sticker-pack",
+    "category": "card-packs"
+  },
+  {
+    "id": "espana-2026-carrefour-sticker-pack",
+    "name": "España 2026 - Carrefour",
+    "franchise": "World Cup",
+    "brand": "Panini",
+    "purchasePrice": "0,00€",
+	"year": "2026",
+    "condition": "Nuevo",
+    "barcode": "80517080352254",
+    "language": "Español",
+    "folder": "espana-2026-carrefour-sticker-pack",
+    "category": "card-packs"
   }
 ]
