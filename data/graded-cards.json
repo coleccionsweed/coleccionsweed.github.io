@@ -54,5 +54,19 @@
     "language": "Español",
     "folder": "lamine-yamal-la-liga-23-24-19-bis",
     "category": "graded-cards"
+  },
+  {
+    "id": "gavi-topps-fc-barcelona-2021-35",
+    "name": "Gavi - FC Barcelona 2021 - 35",
+	"grade": "10",
+    "franchise": "Barça",
+    "brand": "Topps",
+    "purchasePrice": "30,30€",
+	"year": "2021",
+    "condition": "Nuevo",
+    "barcode": "65535407",
+    "language": "Español",
+    "folder": "gavi-topps-fc-barcelona-2021-35",
+    "category": "graded-cards"
   }
 ]
