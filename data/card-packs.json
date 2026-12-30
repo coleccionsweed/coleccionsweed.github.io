@@ -1768,5 +1768,18 @@
     "language": "Español",
     "folder": "la-liga-26-27-sticker-pack",
     "category": "card-packs"
+  },
+  {
+    "id": "fc-barcelona-10-11-sticker-pack",
+    "name": "FC Barcelona 10-11",
+    "franchise": "La Liga",
+    "brand": "Panini",
+    "purchasePrice": "0,00€",
+	"year": "2010",
+    "condition": "Nuevo",
+    "barcode": "8424248999032",
+    "language": "Español",
+    "folder": "fc-barcelona-10-11-sticker-pack",
+    "category": "card-packs"
   }
 ]
