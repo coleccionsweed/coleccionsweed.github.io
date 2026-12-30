@@ -1729,5 +1729,31 @@
     "language": "Español",
     "folder": "super-mario-its-a-me-mario-sticker-pack",
     "category": "card-packs"
+  },
+  {
+    "id": "2006-fifa-world-cup-sticker-pack",
+    "name": "2026 FIFA World Cup",
+    "franchise": "World Cup",
+    "brand": "Panini",
+    "purchasePrice": "0,00€",
+	"year": "2006",
+    "condition": "Nuevo",
+    "barcode": "8018190027259",
+    "language": "Español",
+    "folder": "2006-fifa-world-cup-sticker-pack",
+    "category": "card-packs"
+  },
+  {
+    "id": "fortnite-ready-to-jump-sticker-pack",
+    "name": "Fortnite - Ready to Jump!",
+    "franchise": "Fortnite",
+    "brand": "Panini",
+    "purchasePrice": "0,00€",
+	"year": "2019",
+    "condition": "Nuevo",
+    "barcode": "8018190097719",
+    "language": "Español",
+    "folder": "fortnite-ready-to-jump-sticker-pack",
+    "category": "card-packs"
   }
 ]
