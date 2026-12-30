@@ -1820,5 +1820,17 @@
     "language": "Español",
     "folder": "espana-2026-carrefour-sticker-pack",
     "category": "card-packs"
+  },
+  {
+    "id": "super-comix-sticker-pack",
+    "name": "Super Comix",
+    "franchise": "Super Comix",
+    "brand": "Álbumes Españoles",
+    "purchasePrice": "0,00€",
+	"year": "1987",
+    "condition": "Nuevo",
+    "language": "Español",
+    "folder": "super-comix-sticker-pack",
+    "category": "card-packs"
   }
 ]
